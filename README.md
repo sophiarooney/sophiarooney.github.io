@@ -1,33 +1,26 @@
-# gist-604b-assignment1
-GIST 604B Assignment 1: GitHub Repository Management
+# Sophia Rooney – GIS Portfolio
 
-**Student:** [Sophia Rooney]  
-Course: GIST 604B - Open Source GIS  
-Module 1: Open Source Infrastructure & Workflows  
-Assignment 1: GitHub Repository Management  
-University of Arizona  
+## About
+My name is Sophia and I am from Portland, Oregon. I earned my Bachelor's of Science in Environmental Science with minors in chemistry and sustainability from Santa Clara University. I am currently working towards completing my Master's degree in Geographic Information Systems at the University of Arizona.
 
-## Learning Goals
-In this assignment, I'm learning:
-- GitHub repository management and organization
-- Professional documentation with Markdown
-- Writing and running Python scripts
-- Using GitHub Codespaces as a cloud development environment
-- Practicing the Git workflow (stage → commit → push)
-- Understanding how open source projects use Issues for collaboration
+I am a conservation professional working in Hawai'i to protect Maui's native seabird species! I am particularly interested in data management and GIS as a means for better understanding conservation strategies and outcomes. This page highlights some of my GIS experience and areas of interest. 
 
-## Repository Purpose
-This repository demonstrates GitHub skills including:
-- Creating and organizing a professional project structure
-- Writing clear technical documentation
-- Executing Python code in GitHub Codespaces
-- Using Git for version control
-- Creating labeled Issues to model collaborative workflows
+## Projects
+Below are links to all projects completed in my Web GIS course:
+- [QGIS](https://github.com/sophiarooney/gist-604b-assignment2)
+- [Python](https://github.com/sophiarooney/gist604b-python-fa26)
+- [PostGIS](https://github.com/sophiarooney/gist604b-postgis-fa26)
+- [OpenStreetMap](https://github.com/sophiarooney/gist604b-osm-postgis-fa26)
+- [Leaflet](https://github.com/sophiarooney/gist604b-webgis-leaflet-fa26)
 
-## Repository Structure
-- `docs/` - documentation
-- `scripts/` - Python scripts
 
-## Usage
-To run the hello script:
-python scripts/hello.py
+## Skills
+- QGIS
+- Python
+- Pandas and GeoPandas
+- Jupyter notebooks 
+- PostgreSQL
+- PostGIS
+- OpenStreetMap
+- Leaflet
+- GitHub Pages
