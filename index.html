@@ -6,10 +6,20 @@
 -->
 <html>
 	<head>
-		<title>Prologue by HTML5 UP</title>
+		<title>Sophia Rooney | GIS Portfolio</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+			/* Skills list */
+			ul.skills { list-style: none; padding: 0; margin: 2em 0 0 0; display: flex; flex-wrap: wrap; gap: 0.6em; justify-content: center; }
+			ul.skills li { padding: 0 1.1em; border: solid 1px rgba(144, 144, 144, 0.5); border-radius: 2em; font-size: 0.9em; line-height: 2.4; }
+			/* Project descriptions */
+			article.item p { margin: 0.75em 0 0 0; font-size: 0.9em; line-height: 1.6; }
+			/* Contact buttons */
+			ul.contact-links { list-style: none; padding: 0; margin: 2em 0 0 0; display: flex; flex-wrap: wrap; gap: 1em; justify-content: center; }
+			ul.contact-links li { padding: 0; }
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -20,16 +30,16 @@
 
 					<!-- Logo -->
 						<div id="logo">
-							<span class="image avatar48"><img src="images/avatar.jpg" alt="" /></span>
-							<h1 id="title">Jane Doe</h1>
-							<p>Hyperspace Engineer</p>
+							<span class="image avatar48"><img src="images/avatar.jpg" alt="Sophia Rooney" /></span>
+							<h1 id="title">Sophia Rooney</h1>
+							<p>Master’s Student at the University of Arizona</p>
 						</div>
 
 					<!-- Nav -->
 						<nav id="nav">
 							<ul>
 								<li><a href="#top" id="top-link"><span class="icon solid fa-home">Intro</span></a></li>
-								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Portfolio</span></a></li>
+								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Projects</span></a></li>
 								<li><a href="#about" id="about-link"><span class="icon solid fa-user">About Me</span></a></li>
 								<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Contact</span></a></li>
 							</ul>
@@ -41,11 +51,8 @@
 
 					<!-- Social Icons -->
 						<ul class="icons">
-							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-							<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-							<li><a href="#" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+							<li><a href="https://github.com/sophiarooney" class="icon brands fa-github" target="_blank" rel="noopener"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/sophia-rooney-30a2101b7/" class="icon brands fa-linkedin-in" target="_blank" rel="noopener"><span class="label">LinkedIn</span></a></li>
 						</ul>
 
 				</div>
@@ -60,73 +67,71 @@
 						<div class="container">
 
 							<header>
-								<h2 class="alt">Hi! I'm <strong>Prologue</strong>, a <a href="http://html5up.net/license">free</a> responsive<br />
-								site template designed by <a href="http://html5up.net">HTML5 UP</a>.</h2>
-								<p>Ligula scelerisque justo sem accumsan diam quis<br />
-								vitae natoque dictum sollicitudin elementum.</p>
+								<h2 class="alt">Hi! I'm <strong>Sophia Rooney</strong>, a GIS<br />
+								master’s student at the University of Arizona.</h2>
+								<p>Using GIS to improve conservation<br />
+								management strategies and outcomes.</p>
 							</header>
 
 							<footer>
-								<a href="#portfolio" class="button scrolly">Magna Aliquam</a>
+								<a href="#portfolio" class="button scrolly">View My Projects</a>
 							</footer>
 
 						</div>
 					</section>
 
-				<!-- Portfolio -->
+				<!-- Projects -->
 					<section id="portfolio" class="two">
 						<div class="container">
 
 							<header>
-								<h2>Portfolio</h2>
+								<h2>Projects</h2>
 							</header>
 
-							<p>Vitae natoque dictum etiam semper magnis enim feugiat convallis convallis
-							egestas rhoncus ridiculus in quis risus amet curabitur tempor orci penatibus.
-							Tellus erat mauris ipsum fermentum etiam vivamus eget. Nunc nibh morbi quis
-							fusce hendrerit lacus ridiculus.</p>
+							<p>A selection of my coursework in the Geographic Information Systems program,
+							spanning desktop GIS, Python, spatial databases, and web mapping. Each project
+							links to its GitHub repository.</p>
 
 							<div class="row">
 								<div class="col-4 col-12-mobile">
 									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
+										<a href="https://github.com/sophiarooney/gist-604b-assignment2" class="image fit" target="_blank" rel="noopener"><img src="images/pic02.jpg" alt="QGIS Desktop GIS Projects" /></a>
 										<header>
-											<h3>Ipsum Feugiat</h3>
+											<h3>QGIS Desktop GIS Projects</h3>
 										</header>
+										<p>I used QGIS to download and import spatial data as shapefiles and tabular data. I then used spatial joins, table joins, and spatial queries to analyze and manipulate the data. Finally, I edited the symbology of the raster and vector layers before completing a final map layout.</p>
 									</article>
 									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
+										<a href="https://github.com/sophiarooney/gist604b-webgis-leaflet-fa26" class="image fit" target="_blank" rel="noopener"><img src="images/pic03.jpg" alt="WebGIS and Leaflet" /></a>
 										<header>
-											<h3>Rhoncus Semper</h3>
+											<h3>WebGIS and Leaflet</h3>
 										</header>
-									</article>
-								</div>
-								<div class="col-4 col-12-mobile">
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
-										<header>
-											<h3>Magna Nullam</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
-										<header>
-											<h3>Natoque Vitae</h3>
-										</header>
+										<p>I set up a local development environment using VS Code. I used HTML, CSS, and JavaScript with the Leaflet web mapping library to create a web map of Oregon. I edited the code to include specific map and web design elements as well as pop-ups and interactive layer controls, then used GitHub Pages to publish the final map.</p>
 									</article>
 								</div>
 								<div class="col-4 col-12-mobile">
 									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
+										<a href="https://github.com/sophiarooney/gist604b-python-fa26" class="image fit" target="_blank" rel="noopener"><img src="images/pic04.jpg" alt="Python GIS and Containerization" /></a>
 										<header>
-											<h3>Dolor Penatibus</h3>
+											<h3>Python GIS and Containerization</h3>
 										</header>
+										<p>I learned foundational Python skills for GIS using Pandas, GeoPandas, and Rasterio. I developed reusable Python functions using Jupyter notebooks, which I then used and tested on real data. I also completed a remote sensing workflow using Rasterio.</p>
 									</article>
 									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
+										<a href="https://github.com/sophiarooney/gist604b-postgis-fa26" class="image fit" target="_blank" rel="noopener"><img src="images/pic05.jpg" alt="PostGIS Database Orchestration" /></a>
 										<header>
-											<h3>Orci Convallis</h3>
+											<h3>PostGIS Database Orchestration</h3>
 										</header>
+										<p>I set up a PostGIS-enabled PostgreSQL database and imported real data. I then wrote SQL queries to explore the datasets, which included streets, subway stations, neighborhoods, and census blocks. This work was completed in a containerized GitHub Codespaces environment.</p>
+									</article>
+								</div>
+								<div class="col-4 col-12-mobile">
+									<article class="item">
+										<a href="https://github.com/sophiarooney/gist604b-osm-postgis-fa26" class="image fit" target="_blank" rel="noopener"><img src="images/pic06.jpg" alt="OSM and PostGIS Spatial Analysis" /></a>
+										<header>
+											<h3>OSM &amp; PostGIS Spatial Analysis</h3>
+										</header>
+										<p>I set up a PostGIS-enabled PostgreSQL database and imported data from OpenStreetMap into it. I then wrote SQL queries to extract information and answer questions about the data. I first completed this process for the state of Arizona, then adapted the workflow for different datasets from Oregon, and used Jupyter notebooks to visualize the results.</p>
 									</article>
 								</div>
 							</div>
@@ -144,12 +149,40 @@
 
 							<a href="#" class="image featured"><img src="images/pic08.jpg" alt="" /></a>
 
-							<p>Tincidunt eu elit diam magnis pretium accumsan etiam id urna. Ridiculus
-							ultricies curae quis et rhoncus velit. Lobortis elementum aliquet nec vitae
-							laoreet eget cubilia quam non etiam odio tincidunt montes. Elementum sem
-							parturient nulla quam placerat viverra mauris non cum elit tempus ullamcorper
-							dolor. Libero rutrum ut lacinia donec curae mus vel quisque sociis nec
-							ornare iaculis.</p>
+							<p>I graduated from Santa Clara University with a Bachelor’s of Science in
+							environmental science and minors in chemistry and sustainability. I am currently
+							pursuing my Master’s in Geographic Information Systems (GIS) from the University
+							of Arizona. I first became interested in GIS in undergrad, where I was introduced
+							to GIS in my environmental science course work. Since then, I began working in
+							seabird conservation, where I have been able to better experience and understand
+							the power of GIS. I am excited about using GIS to improve conservation management
+							strategies and outcomes.</p>
+
+							<header>
+								<h3>Skills</h3>
+							</header>
+
+							<ul class="skills">
+								<li>GitHub</li>
+								<li>GitHub Codespaces</li>
+								<li>GitHub Pages</li>
+								<li>QGIS</li>
+								<li>Python</li>
+								<li>Pandas</li>
+								<li>GeoPandas</li>
+								<li>Docker</li>
+								<li>Rasterio</li>
+								<li>PostgreSQL</li>
+								<li>PostGIS</li>
+								<li>Jupyter Notebooks</li>
+								<li>SQL</li>
+								<li>OpenStreetMap</li>
+								<li>Leaflet</li>
+								<li>HTML</li>
+								<li>CSS</li>
+								<li>JavaScript</li>
+								<li>VS Code</li>
+							</ul>
 
 						</div>
 					</section>
@@ -162,23 +195,12 @@
 								<h2>Contact</h2>
 							</header>
 
-							<p>Elementum sem parturient nulla quam placerat viverra
-							mauris non cum elit tempus ullamcorper dolor. Libero rutrum ut lacinia
-							donec curae mus. Eleifend id porttitor ac ultricies lobortis sem nunc
-							orci ridiculus faucibus a consectetur. Porttitor curae mauris urna mi dolor.</p>
+							<p>Interested in my work or want to connect? You can find me on GitHub and LinkedIn.</p>
 
-							<form method="post" action="#">
-								<div class="row">
-									<div class="col-6 col-12-mobile"><input type="text" name="name" placeholder="Name" /></div>
-									<div class="col-6 col-12-mobile"><input type="text" name="email" placeholder="Email" /></div>
-									<div class="col-12">
-										<textarea name="message" placeholder="Message"></textarea>
-									</div>
-									<div class="col-12">
-										<input type="submit" value="Send Message" />
-									</div>
-								</div>
-							</form>
+							<ul class="contact-links">
+								<li><a href="https://github.com/sophiarooney" class="button" target="_blank" rel="noopener">GitHub Profile</a></li>
+								<li><a href="https://www.linkedin.com/in/sophia-rooney-30a2101b7/" class="button" target="_blank" rel="noopener">LinkedIn</a></li>
+							</ul>
 
 						</div>
 					</section>
@@ -190,7 +212,7 @@
 
 				<!-- Copyright -->
 					<ul class="copyright">
-						<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						<li>&copy; Sophia Rooney. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 					</ul>
 
 			</div>
